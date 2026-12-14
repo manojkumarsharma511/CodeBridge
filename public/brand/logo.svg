@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 156" fill="none" role="img" aria-label="CodeBridge Solutions emblem">
+  <defs>
+    <linearGradient id="cb-grad" x1="18" y1="16" x2="220" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#086BFF" />
+      <stop offset="52%" stop-color="#00B8FF" />
+      <stop offset="100%" stop-color="#00DDF5" />
+    </linearGradient>
+    <linearGradient id="cb-span" x1="16" y1="86" x2="224" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9BE7FF" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#9BE7FF" />
+    </linearGradient>
+  </defs>
+  <!-- C shape -->
+  <path
+    d="M116 20H78C46 20 26 42 26 78C26 114 46 136 78 136H118L130 112H80C60 112 52 99 52 78C52 57 60 44 80 44H106L116 20Z"
+    fill="url(#cb-grad)"
+  />
+  <!-- B shape -->
+  <path
+    d="M126 20H174C198 20 212 34 212 53C212 65 205 74 194 78C207 82 214 93 214 106C214 125 198 136 172 136H126L138 112H170C182 112 188 107 188 99C188 91 182 87 168 87H144L148 68H170C181 68 186 64 186 56C186 48 180 44 168 44H116L126 20Z"
+    fill="url(#cb-grad)"
+  />
+  <!-- Suspension bridge towers & deck -->
+  <path
+    d="M14 108C56 76 184 76 226 108C184 86 56 86 14 108Z"
+    fill="url(#cb-span)"
+  />
+  <rect x="86" y="47" width="8" height="36" rx="2" fill="#FFFFFF" />
+  <rect x="146" y="47" width="8" height="36" rx="2" fill="#FFFFFF" />
+  <path
+    d="M36 96C58 84 76 68 90 50C106 66 134 66 150 50C164 68 182 84 204 96"
+    stroke="#FFFFFF"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+  <line x1="60" y1="84" x2="60" y2="91" stroke="#DCEEFF" stroke-width="2" />
+  <line x1="74" y1="71" x2="74" y2="87" stroke="#DCEEFF" stroke-width="2" />
+  <line x1="106" y1="62" x2="106" y2="83" stroke="#DCEEFF" stroke-width="2" />
+  <line x1="120" y1="64" x2="120" y2="82" stroke="#DCEEFF" stroke-width="2" />
+  <line x1="134" y1="62" x2="134" y2="83" stroke="#DCEEFF" stroke-width="2" />
+  <line x1="166" y1="71" x2="166" y2="87" stroke="#DCEEFF" stroke-width="2" />
+  <line x1="180" y1="84" x2="180" y2="91" stroke="#DCEEFF" stroke-width="2" />
+  <!-- Code brackets -->
+  <path
+    d="M104 101L93 109L104 117M136 101L147 109L136 117M124 98L116 120"
+    stroke="#00DDF5"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

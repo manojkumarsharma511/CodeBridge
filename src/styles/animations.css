@@ -1,0 +1,54 @@
+@keyframes cb-pulse-line {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+@keyframes cb-float-subtle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes cb-signal-travel {
+  0% {
+    stroke-dashoffset: 280;
+    opacity: 0.15;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.2;
+  }
+}
+
+.animate-cb-pulse {
+  animation: cb-pulse-line 4s ease-in-out infinite;
+}
+
+.animate-cb-float {
+  animation: cb-float-subtle 6s ease-in-out infinite;
+}
+
+.animate-cb-signal {
+  stroke-dasharray: 44 236;
+  animation: cb-signal-travel 4.8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cb-pulse,
+  .animate-cb-float,
+  .animate-cb-signal {
+    animation: none;
+  }
+}
