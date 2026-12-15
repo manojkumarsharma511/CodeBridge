@@ -90,61 +90,21 @@ export const careersConfig = {
 
 export const jobListings: JobListing[] = [
   {
-    id: "frontend-react-developer",
-    title: "Frontend Developer (React & TypeScript)",
-    type: "Full-Time",
-    location: "Remote (Configurable)",
-    department: "Engineering",
-    summary:
-      "Build accessible, responsive web applications and marketing platforms using React, TypeScript, Tailwind CSS, and modern testing tools.",
-    responsibilities: [
-      "Implement reusable UI components with semantic HTML and WCAG 2.2 AA accessibility.",
-      "Integrate REST APIs and form validation schemas using React Hook Form and Zod.",
-      "Collaborate closely with designers to preserve layout hierarchy across mobile and desktop viewports.",
-    ],
-    requirements: [
-      "Strong command of React, TypeScript, modern CSS (Grid/Flexbox), and Git workflows.",
-      "Attention to typography, spacing, responsiveness, and browser debugging.",
-      "Experience writing clean unit or end-to-end tests is a plus.",
-    ],
-    isConfigured: true,
-  },
-  {
-    id: "backend-java-spring-developer",
-    title: "Backend Developer (Java / Spring Boot)",
-    type: "Full-Time",
-    location: "Remote (Configurable)",
-    department: "Engineering",
-    summary:
-      "Design and maintain secure REST APIs, relational data models, and business logic for custom software and ERP platforms.",
-    responsibilities: [
-      "Build modular Spring Boot services backed by PostgreSQL or MySQL.",
-      "Implement role-based access controls, validation, and structured error handling.",
-      "Write integration tests and clear API documentation for frontend teams.",
-    ],
-    requirements: [
-      "Solid experience with Java, Spring Boot, SQL schema design, and REST API conventions.",
-      "Understanding of authentication, pagination, and transactional integrity.",
-      "Familiarity with Docker and CI/CD pipelines.",
-    ],
-    isConfigured: true,
-  },
-  {
-    id: "software-engineering-intern",
-    title: "Software Engineering Intern (Web / Mobile)",
+    id: "software-developer-intern",
+    title: "Software Developer Intern",
     type: "Internship",
     location: "Remote (Configurable)",
     department: "Engineering",
     summary:
-      "A mentored project-based internship for final-year students or recent graduates interested in React, Node.js, Spring Boot, or Flutter.",
+      "Currently hiring: a mentored project-based internship for students and early-career developers interested in building real web, backend, and mobile software with React, TypeScript, Spring Boot, Node.js, or Flutter.",
     responsibilities: [
-      "Contribute to scoped frontend components, API endpoints, or QA test suites under senior review.",
-      "Participate in sprint standups, code reviews, and technical documentation.",
-      "Learn production workflows including Git branching, responsive QA, and accessibility basics.",
+      "Contribute to scoped frontend components, REST APIs, or QA test suites under senior review.",
+      "Participate in sprint check-ins, pull request code reviews, and technical documentation.",
+      "Practice production engineering habits including Git workflows, responsive UI, and accessibility basics.",
     ],
     requirements: [
-      "Foundational knowledge of HTML/CSS/JavaScript or Java/Dart from coursework or personal projects.",
-      "Public GitHub projects or live demos demonstrating initiative and problem-solving.",
+      "Foundational knowledge of HTML/CSS/JavaScript/TypeScript, Java, or Dart from coursework or personal projects.",
+      "Public GitHub repositories or live demos demonstrating initiative and problem-solving.",
       "Consistent weekly availability communicated upfront.",
     ],
     isConfigured: true,

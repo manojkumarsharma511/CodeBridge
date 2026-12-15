@@ -49,11 +49,11 @@ export function Footer() {
               {siteConfig.description}
             </p>
 
-            <div className="mt-6">
-              <p className="text-xs font-semibold tracking-[0.14em] text-[#7F91AE] uppercase">
-                Connect
-              </p>
-              {configuredSocials.length > 0 ? (
+            {configuredSocials.length > 0 ? (
+              <div className="mt-6">
+                <p className="text-xs font-semibold tracking-[0.14em] text-[#7F91AE] uppercase">
+                  Connect
+                </p>
                 <div className="mt-3 flex flex-wrap gap-2.5">
                   {configuredSocials.map((social) => (
                     <a
@@ -69,14 +69,8 @@ export function Footer() {
                     </a>
                   ))}
                 </div>
-              ) : (
-                <p className="mt-2 text-xs text-[#7F91AE]">
-                  LinkedIn, GitHub, and optional Instagram links can be configured in{" "}
-                  <code className="text-[#AAB7CC]">src/config/site.ts</code> or{" "}
-                  <code className="text-[#AAB7CC]">.env</code>.
-                </p>
-              )}
-            </div>
+              </div>
+            ) : null}
           </div>
 
           <div className="lg:col-span-2">

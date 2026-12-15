@@ -117,6 +117,17 @@ test.describe("CodeBridge Solutions E2E & Accessibility", () => {
       page.getByRole("link", { name: /open whatsapp to send message/i }),
     ).toHaveAttribute("href", /https:\/\/wa\.me\/916350542691\?text=/);
 
+    // Careers page: only Software Developer Intern hiring, Apply link scrolls to form
+    await page.goto("/careers");
+    await expect(
+      page.getByRole("heading", { name: "Software Developer Intern", level: 2, exact: true }),
+    ).toBeVisible();
+    await expect(page.getByRole("heading", { name: /frontend developer/i })).not.toBeVisible();
+    const applyLink = page.getByRole("link", { name: /apply now/i });
+    await expect(applyLink).toHaveAttribute("href", "#career-application-form");
+    await applyLink.click();
+    await expect(page.getByLabel(/position/i)).toHaveValue("Software Developer Intern");
+
     // Mobile menu check at 375px
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto("/");

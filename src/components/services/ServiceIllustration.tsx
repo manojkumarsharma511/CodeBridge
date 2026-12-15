@@ -14,7 +14,7 @@ export function ServiceIllustration({
       aria-label={`${title} technical architecture diagram`}
     >
       <div
-        className="pointer-events-none absolute -top-12 -right-12 h-36 w-36 rounded-full bg-[#00DDF5]/12 blur-2xl"
+        className="pointer-events-none absolute -top-12 -right-12 h-36 w-36 rounded-full bg-[#00DDF5]/10 blur-2xl"
         aria-hidden="true"
       />
       <svg viewBox="0 0 420 260" className="h-auto w-full" aria-hidden="true">
@@ -36,141 +36,259 @@ export function ServiceIllustration({
           <g>
             <rect
               x="24"
-              y="24"
+              y="22"
               width="372"
-              height="212"
+              height="216"
               rx="14"
               fill="#08152B"
               stroke="#1C3454"
               strokeWidth="1.5"
             />
-            <line x1="24" y1="58" x2="396" y2="58" stroke="#1C3454" />
-            <circle cx="46" cy="41" r="5" fill="#086BFF" />
-            <circle cx="64" cy="41" r="5" fill="#00DDF5" />
-            <rect x="88" y="34" width="160" height="14" rx="7" fill="#0B1930" stroke="#1C3454" />
-            <rect x="44" y="80" width="175" height="18" rx="4" fill="url(#svc-grad-web)" />
-            <rect x="44" y="108" width="145" height="10" rx="4" fill="#AAB7CC" fillOpacity="0.35" />
-            <rect x="44" y="126" width="120" height="10" rx="4" fill="#AAB7CC" fillOpacity="0.25" />
-            <rect x="44" y="154" width="96" height="30" rx="8" fill="#086BFF" />
-            <rect x="244" y="78" width="132" height="132" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <line x1="24" y1="56" x2="396" y2="56" stroke="#1C3454" />
+            <circle cx="46" cy="39" r="4.5" fill="#086BFF" />
+            <circle cx="62" cy="39" r="4.5" fill="#00DDF5" />
+            <rect x="84" y="31" width="180" height="16" rx="6" fill="#0B1930" stroke="#1C3454" />
+            <text x="94" y="42" fill="#8FA4C4" fontSize="9" fontFamily="monospace">
+              https://app.domain.com
+            </text>
+            <rect x="44" y="76" width="176" height="18" rx="4" fill="url(#svc-grad-web)" />
+            <rect x="44" y="104" width="145" height="9" rx="4" fill="#AAB7CC" fillOpacity="0.35" />
+            <rect x="44" y="121" width="120" height="9" rx="4" fill="#AAB7CC" fillOpacity="0.25" />
+            <rect x="44" y="148" width="102" height="30" rx="8" fill="#086BFF" />
+            <text
+              x="66"
+              y="167"
+              fill="#FFFFFF"
+              fontSize="10"
+              fontFamily="Space Grotesk, sans-serif"
+              fontWeight="600"
+            >
+              Get Started
+            </text>
+            <rect x="242" y="76" width="134" height="136" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <text x="256" y="96" fill="#00DDF5" fontSize="9.5" fontFamily="monospace">
+              PRERENDERED SEO
+            </text>
             <path
-              d="M266 164L296 122L322 146L354 106"
+              d="M262 162L292 126L318 148L354 108"
               stroke="#00DDF5"
               strokeWidth="3"
               strokeLinecap="round"
               fill="none"
             />
+            <text x="256" y="196" fill="#AAB7CC" fontSize="9.5" fontFamily="monospace">
+              React • TypeScript
+            </text>
           </g>
         )}
 
         {variant === "ecommerce" && (
           <g>
-            <rect x="24" y="24" width="230" height="212" rx="14" fill="#08152B" stroke="#1C3454" />
-            <rect x="40" y="44" width="90" height="78" rx="10" fill="#0B1930" stroke="#1C3454" />
-            <rect x="144" y="44" width="90" height="78" rx="10" fill="#0B1930" stroke="#1C3454" />
-            <rect x="40" y="136" width="90" height="78" rx="10" fill="#0B1930" stroke="#1C3454" />
-            <rect x="144" y="136" width="90" height="78" rx="10" fill="#0B1930" stroke="#1C3454" />
+            <rect x="24" y="22" width="230" height="216" rx="14" fill="#08152B" stroke="#1C3454" />
+            <rect x="40" y="42" width="90" height="78" rx="10" fill="#0B1930" stroke="#1C3454" />
+            <rect x="144" y="42" width="90" height="78" rx="10" fill="#0B1930" stroke="#1C3454" />
+            <rect x="40" y="134" width="90" height="78" rx="10" fill="#0B1930" stroke="#1C3454" />
+            <rect x="144" y="134" width="90" height="78" rx="10" fill="#0B1930" stroke="#1C3454" />
+            <rect x="52" y="54" width="66" height="32" rx="6" fill="#086BFF" fillOpacity="0.22" />
+            <rect x="156" y="54" width="66" height="32" rx="6" fill="#00DDF5" fillOpacity="0.18" />
             <rect
               x="270"
-              y="24"
+              y="22"
               width="126"
-              height="212"
+              height="216"
               rx="14"
               fill="#0B1930"
               stroke="#00DDF5"
               strokeOpacity="0.45"
             />
-            <rect x="288" y="48" width="90" height="14" rx="4" fill="#00DDF5" fillOpacity="0.7" />
-            <rect x="288" y="80" width="90" height="36" rx="8" fill="#08152B" stroke="#1C3454" />
-            <rect x="288" y="126" width="90" height="36" rx="8" fill="#08152B" stroke="#1C3454" />
-            <rect x="288" y="182" width="90" height="32" rx="8" fill="url(#svc-grad-ecommerce)" />
+            <text x="288" y="48" fill="#00DDF5" fontSize="10" fontFamily="monospace">
+              CHECKOUT
+            </text>
+            <rect x="288" y="68" width="90" height="36" rx="8" fill="#08152B" stroke="#1C3454" />
+            <rect x="288" y="114" width="90" height="36" rx="8" fill="#08152B" stroke="#1C3454" />
+            <rect x="288" y="176" width="90" height="34" rx="8" fill="url(#svc-grad-ecommerce)" />
+            <text
+              x="312"
+              y="197"
+              fill="#020817"
+              fontSize="10"
+              fontFamily="Space Grotesk, sans-serif"
+              fontWeight="700"
+            >
+              Pay Now
+            </text>
           </g>
         )}
 
         {variant === "custom" && (
           <g>
-            <rect x="28" y="34" width="164" height="192" rx="14" fill="#08152B" stroke="#1C3454" />
-            <rect x="46" y="56" width="128" height="12" rx="4" fill="#00DDF5" fillOpacity="0.8" />
-            <rect x="46" y="82" width="96" height="10" rx="4" fill="#1C3454" />
-            <rect x="46" y="102" width="114" height="10" rx="4" fill="#086BFF" fillOpacity="0.7" />
-            <rect x="46" y="122" width="84" height="10" rx="4" fill="#1C3454" />
-            <rect x="46" y="152" width="128" height="52" rx="10" fill="#0B1930" stroke="#1C3454" />
+            <rect x="26" y="30" width="168" height="200" rx="14" fill="#08152B" stroke="#1C3454" />
+            <text x="44" y="54" fill="#00DDF5" fontSize="9.5" fontFamily="monospace">
+              CLIENT PORTAL
+            </text>
+            <rect x="44" y="68" width="132" height="10" rx="4" fill="#086BFF" fillOpacity="0.7" />
+            <rect x="44" y="88" width="96" height="9" rx="4" fill="#1C3454" />
+            <rect x="44" y="106" width="114" height="9" rx="4" fill="#1C3454" />
+            <rect x="44" y="140" width="132" height="66" rx="10" fill="#0B1930" stroke="#1C3454" />
+            <text x="58" y="177" fill="#AAB7CC" fontSize="9.5" fontFamily="monospace">
+              RBAC • Workflows
+            </text>
             <path d="M196 130H234" stroke="#00DDF5" strokeWidth="2.5" strokeDasharray="5 5" />
-            <rect x="236" y="44" width="156" height="76" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <rect x="236" y="42" width="158" height="76" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <text
+              x="290"
+              y="76"
+              fill="#FFFFFF"
+              fontSize="11"
+              fontFamily="Space Grotesk, sans-serif"
+            >
+              Spring Boot
+            </text>
+            <text x="290" y="94" fill="#8FA4C4" fontSize="9.5" fontFamily="monospace">
+              REST API Layer
+            </text>
             <rect
               x="236"
               y="140"
-              width="156"
+              width="158"
               height="76"
               rx="12"
               fill="#0B1930"
               stroke="#086BFF"
               strokeOpacity="0.6"
             />
-            <circle cx="264" cy="82" r="14" fill="#086BFF" fillOpacity="0.3" stroke="#086BFF" />
+            <text
+              x="290"
+              y="174"
+              fill="#FFFFFF"
+              fontSize="11"
+              fontFamily="Space Grotesk, sans-serif"
+            >
+              PostgreSQL
+            </text>
+            <text x="290" y="192" fill="#8FA4C4" fontSize="9.5" fontFamily="monospace">
+              Audit & Ledgers
+            </text>
+            <circle cx="264" cy="80" r="14" fill="#086BFF" fillOpacity="0.3" stroke="#086BFF" />
             <circle cx="264" cy="178" r="14" fill="#00DDF5" fillOpacity="0.25" stroke="#00DDF5" />
           </g>
         )}
 
         {variant === "erp" && (
           <g>
-            <rect x="30" y="28" width="360" height="204" rx="14" fill="#08152B" stroke="#1C3454" />
-            <rect x="48" y="48" width="96" height="52" rx="10" fill="#0B1930" stroke="#1C3454" />
+            <rect x="28" y="26" width="364" height="208" rx="14" fill="#08152B" stroke="#1C3454" />
+            <rect x="48" y="46" width="96" height="52" rx="10" fill="#0B1930" stroke="#1C3454" />
+            <text
+              x="64"
+              y="76"
+              fill="#FFFFFF"
+              fontSize="10.5"
+              fontFamily="Space Grotesk, sans-serif"
+            >
+              Inventory
+            </text>
             <rect
               x="162"
-              y="48"
+              y="46"
               width="96"
               height="52"
               rx="10"
               fill="#0B1930"
               stroke="#00DDF5"
-              strokeOpacity="0.5"
+              strokeOpacity="0.55"
             />
-            <rect x="276" y="48" width="96" height="52" rx="10" fill="#0B1930" stroke="#1C3454" />
+            <text
+              x="176"
+              y="76"
+              fill="#00DDF5"
+              fontSize="10.5"
+              fontFamily="Space Grotesk, sans-serif"
+            >
+              Approvals
+            </text>
+            <rect x="276" y="46" width="96" height="52" rx="10" fill="#0B1930" stroke="#1C3454" />
+            <text
+              x="298"
+              y="76"
+              fill="#FFFFFF"
+              fontSize="10.5"
+              fontFamily="Space Grotesk, sans-serif"
+            >
+              Billing
+            </text>
             <path
-              d="M96 100V126H324V100M210 100V138"
+              d="M96 98V124H324V98M210 98V136"
               stroke="url(#svc-grad-erp)"
               strokeWidth="2.5"
               fill="none"
             />
-            <rect x="48" y="138" width="324" height="74" rx="12" fill="#0B1930" stroke="#1C3454" />
-            <rect x="70" y="160" width="280" height="10" rx="5" fill="#1C3454" />
-            <rect x="70" y="160" width="196" height="10" rx="5" fill="url(#svc-grad-erp)" />
-            <rect x="70" y="182" width="160" height="10" rx="5" fill="#AAB7CC" fillOpacity="0.3" />
+            <rect x="48" y="136" width="324" height="76" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <text x="70" y="158" fill="#AAB7CC" fontSize="9.5" fontFamily="monospace">
+              UNIFIED LEDGER SYNC
+            </text>
+            <rect x="70" y="170" width="280" height="10" rx="5" fill="#1C3454" />
+            <rect x="70" y="170" width="196" height="10" rx="5" fill="url(#svc-grad-erp)" />
           </g>
         )}
 
         {variant === "mobile" && (
           <g>
             <rect
-              x="72"
-              y="22"
-              width="118"
-              height="216"
+              x="68"
+              y="20"
+              width="122"
+              height="220"
               rx="22"
               fill="#08152B"
               stroke="#00DDF5"
               strokeOpacity="0.65"
               strokeWidth="2"
             />
-            <rect x="112" y="34" width="38" height="5" rx="2.5" fill="#1C3454" />
+            <rect x="110" y="32" width="38" height="5" rx="2.5" fill="#1C3454" />
             <rect
-              x="88"
-              y="54"
+              x="86"
+              y="52"
               width="86"
               height="44"
               rx="10"
               fill="url(#svc-grad-mobile)"
-              fillOpacity="0.25"
+              fillOpacity="0.22"
               stroke="#086BFF"
             />
-            <rect x="88" y="110" width="86" height="26" rx="8" fill="#0B1930" stroke="#1C3454" />
-            <rect x="88" y="146" width="86" height="26" rx="8" fill="#0B1930" stroke="#1C3454" />
-            <rect x="88" y="188" width="86" height="28" rx="8" fill="#086BFF" />
-            <rect x="228" y="56" width="144" height="62" rx="12" fill="#0B1930" stroke="#1C3454" />
-            <rect x="228" y="138" width="144" height="62" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <text x="98" y="78" fill="#FFFFFF" fontSize="10" fontFamily="Space Grotesk, sans-serif">
+              Flutter App
+            </text>
+            <rect x="86" y="108" width="86" height="26" rx="8" fill="#0B1930" stroke="#1C3454" />
+            <rect x="86" y="144" width="86" height="26" rx="8" fill="#0B1930" stroke="#1C3454" />
+            <rect x="86" y="186" width="86" height="28" rx="8" fill="#086BFF" />
+            <rect x="226" y="54" width="148" height="62" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <text
+              x="244"
+              y="82"
+              fill="#00DDF5"
+              fontSize="10.5"
+              fontFamily="Space Grotesk, sans-serif"
+            >
+              iOS & Android
+            </text>
+            <text x="244" y="99" fill="#8FA4C4" fontSize="9.5" fontFamily="monospace">
+              Single Dart Codebase
+            </text>
+            <rect x="226" y="136" width="148" height="62" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <text
+              x="244"
+              y="164"
+              fill="#FFFFFF"
+              fontSize="10.5"
+              fontFamily="Space Grotesk, sans-serif"
+            >
+              Offline & Push
+            </text>
+            <text x="244" y="181" fill="#8FA4C4" fontSize="9.5" fontFamily="monospace">
+              Firebase + REST Sync
+            </text>
             <path
-              d="M190 88H228M190 168H228"
+              d="M190 86H226M190 166H226"
               stroke="#00DDF5"
               strokeWidth="2"
               strokeDasharray="4 4"
@@ -180,10 +298,10 @@ export function ServiceIllustration({
 
         {variant === "uiux" && (
           <g>
-            <rect x="28" y="30" width="224" height="200" rx="14" fill="#08152B" stroke="#1C3454" />
+            <rect x="26" y="28" width="226" height="204" rx="14" fill="#08152B" stroke="#1C3454" />
             <circle
               cx="88"
-              cy="96"
+              cy="94"
               r="34"
               fill="#086BFF"
               fillOpacity="0.25"
@@ -192,7 +310,7 @@ export function ServiceIllustration({
             />
             <rect
               x="140"
-              y="68"
+              y="66"
               width="88"
               height="56"
               rx="10"
@@ -203,62 +321,106 @@ export function ServiceIllustration({
             />
             <rect x="52" y="148" width="176" height="16" rx="6" fill="#0B1930" stroke="#1C3454" />
             <rect x="52" y="176" width="120" height="28" rx="8" fill="url(#svc-grad-uiux)" />
-            <rect x="272" y="44" width="120" height="172" rx="14" fill="#0B1930" stroke="#1C3454" />
-            <circle cx="304" cy="78" r="12" fill="#086BFF" />
-            <circle cx="336" cy="78" r="12" fill="#00DDF5" />
-            <circle cx="368" cy="78" r="12" fill="#1C3454" />
-            <rect x="292" y="114" width="80" height="12" rx="4" fill="#FFFFFF" fillOpacity="0.7" />
-            <rect x="292" y="138" width="64" height="10" rx="4" fill="#AAB7CC" fillOpacity="0.4" />
-            <rect x="292" y="160" width="76" height="10" rx="4" fill="#AAB7CC" fillOpacity="0.3" />
+            <rect x="272" y="42" width="122" height="176" rx="14" fill="#0B1930" stroke="#1C3454" />
+            <circle cx="302" cy="76" r="11" fill="#086BFF" />
+            <circle cx="334" cy="76" r="11" fill="#00DDF5" />
+            <circle cx="366" cy="76" r="11" fill="#1C3454" />
+            <text
+              x="290"
+              y="114"
+              fill="#FFFFFF"
+              fontSize="10"
+              fontFamily="Space Grotesk, sans-serif"
+            >
+              Design Tokens
+            </text>
+            <text x="290" y="136" fill="#8FA4C4" fontSize="9.5" fontFamily="monospace">
+              WCAG 2.2 AA
+            </text>
+            <text x="290" y="158" fill="#8FA4C4" fontSize="9.5" fontFamily="monospace">
+              Figma Specs
+            </text>
           </g>
         )}
 
         {variant === "api" && (
           <g>
-            <rect x="28" y="44" width="104" height="68" rx="12" fill="#0B1930" stroke="#1C3454" />
-            <rect x="28" y="148" width="104" height="68" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <rect x="26" y="42" width="106" height="68" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <text x="48" y="80" fill="#AAB7CC" fontSize="10" fontFamily="monospace">
+              STOREFRONT
+            </text>
+            <rect x="26" y="146" width="106" height="68" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <text x="52" y="184" fill="#AAB7CC" fontSize="10" fontFamily="monospace">
+              PAYMENTS
+            </text>
             <rect
-              x="166"
-              y="88"
-              width="96"
+              x="164"
+              y="86"
+              width="98"
               height="84"
               rx="14"
               fill="#08152B"
               stroke="#00DDF5"
               strokeWidth="2"
             />
-            <rect x="294" y="44" width="100" height="68" rx="12" fill="#0B1930" stroke="#086BFF" />
-            <rect x="294" y="148" width="100" height="68" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <text
+              x="182"
+              y="132"
+              fill="#FFFFFF"
+              fontSize="10.5"
+              fontFamily="Space Grotesk, sans-serif"
+            >
+              API Bridge
+            </text>
+            <rect x="294" y="42" width="100" height="68" rx="12" fill="#0B1930" stroke="#086BFF" />
+            <text x="322" y="80" fill="#9CC7FF" fontSize="10" fontFamily="monospace">
+              ERP / CRM
+            </text>
+            <rect x="294" y="146" width="100" height="68" rx="12" fill="#0B1930" stroke="#1C3454" />
+            <text x="314" y="184" fill="#AAB7CC" fontSize="10" fontFamily="monospace">
+              WEBHOOKS
+            </text>
             <path
-              d="M132 78L166 116M132 182L166 144M262 116L294 78M262 144L294 182"
+              d="M132 76L164 114M132 180L164 142M262 114L294 76M262 142L294 180"
               stroke="url(#svc-grad-api)"
               strokeWidth="2.5"
             />
-            <circle cx="214" cy="130" r="16" fill="#00DDF5" fillOpacity="0.2" stroke="#00DDF5" />
           </g>
         )}
 
         {variant === "support" && (
           <g>
-            <rect x="34" y="34" width="352" height="192" rx="14" fill="#08152B" stroke="#1C3454" />
+            <rect x="32" y="32" width="356" height="196" rx="14" fill="#08152B" stroke="#1C3454" />
             <path
-              d="M210 66L262 86V128C262 162 238 188 210 198C182 188 158 162 158 128V86L210 66Z"
+              d="M210 64L262 84V126C262 160 238 186 210 196C182 186 158 160 158 126V84L210 64Z"
               fill="#0B1930"
               stroke="url(#svc-grad-support)"
               strokeWidth="2.5"
             />
             <path
-              d="M190 130L204 144L232 114"
+              d="M190 128L204 142L232 112"
               stroke="#00DDF5"
               strokeWidth="4"
               strokeLinecap="round"
               strokeLinejoin="round"
               fill="none"
             />
-            <rect x="60" y="86" width="76" height="16" rx="5" fill="#0B1930" stroke="#1C3454" />
-            <rect x="60" y="118" width="76" height="16" rx="5" fill="#0B1930" stroke="#1C3454" />
-            <rect x="284" y="86" width="76" height="16" rx="5" fill="#0B1930" stroke="#1C3454" />
-            <rect x="284" y="118" width="76" height="16" rx="5" fill="#0B1930" stroke="#1C3454" />
+            <rect x="56" y="84" width="84" height="24" rx="6" fill="#0B1930" stroke="#1C3454" />
+            <text x="68" y="100" fill="#AAB7CC" fontSize="9.5" fontFamily="monospace">
+              PATCHING
+            </text>
+            <rect x="56" y="122" width="84" height="24" rx="6" fill="#0B1930" stroke="#1C3454" />
+            <text x="72" y="138" fill="#AAB7CC" fontSize="9.5" fontFamily="monospace">
+              BACKUPS
+            </text>
+            <rect x="280" y="84" width="84" height="24" rx="6" fill="#0B1930" stroke="#1C3454" />
+            <text x="294" y="100" fill="#00DDF5" fontSize="9.5" fontFamily="monospace">
+              VITALS QA
+            </text>
+            <rect x="280" y="122" width="84" height="24" rx="6" fill="#0B1930" stroke="#1C3454" />
+            <text x="296" y="138" fill="#AAB7CC" fontSize="9.5" fontFamily="monospace">
+              UPDATES
+            </text>
           </g>
         )}
       </svg>

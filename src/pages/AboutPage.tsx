@@ -43,9 +43,9 @@ export function AboutPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="cb-card-surface flex flex-col items-center rounded-3xl p-8 text-center">
+              <div className="flex flex-col items-center rounded-3xl border border-[#1C3454] bg-[#020817] p-7 text-center shadow-[0_20px_50px_-28px_rgba(8,107,255,0.35)]">
                 <BrandLogo variant="full" />
-                <p className="mt-5 text-sm leading-relaxed text-[#AAB7CC]">
+                <p className="mt-4 text-sm leading-relaxed text-[#AAB7CC]">
                   {siteConfig.primaryPositioning}
                 </p>
               </div>

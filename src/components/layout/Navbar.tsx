@@ -92,11 +92,11 @@ export function Navbar() {
                         onMouseEnter={handleOpenServices}
                         onMouseLeave={handleCloseServicesDelayed}
                       >
-                        <div className="flex items-center">
+                        <div className="relative flex items-center">
                           <Link
                             to={item.to}
                             className={cn(
-                              "rounded-l-lg px-3 py-2 text-sm font-medium transition-colors",
+                              "rounded-l-lg py-2 pr-1.5 pl-3 text-sm font-medium transition-colors",
                               isActive ? "text-[#00DDF5]" : "text-[#AAB7CC] hover:text-white",
                             )}
                           >
@@ -111,7 +111,7 @@ export function Navbar() {
                               setServicesOpenPath((prev) => (prev === pathname ? null : pathname))
                             }
                             className={cn(
-                              "cursor-pointer rounded-r-lg px-1.5 py-2 transition-colors",
+                              "cursor-pointer rounded-r-lg py-2 pr-2.5 pl-1 transition-colors",
                               servicesOpen || isActive
                                 ? "text-[#00DDF5]"
                                 : "text-[#AAB7CC] hover:text-white",
@@ -125,6 +125,12 @@ export function Navbar() {
                               aria-hidden="true"
                             />
                           </button>
+                          {isActive ? (
+                            <span
+                              className="absolute right-3 bottom-0.5 left-3 h-0.5 rounded-full bg-gradient-to-r from-[#086BFF] to-[#00DDF5]"
+                              aria-hidden="true"
+                            />
+                          ) : null}
                         </div>
 
                         <AnimatePresence>

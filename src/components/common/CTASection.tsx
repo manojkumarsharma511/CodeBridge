@@ -20,7 +20,7 @@ export function CTASection({
   secondaryTo = "/services",
 }: CTASectionProps) {
   return (
-    <section className="py-16 sm:py-20 lg:py-24" aria-labelledby="cta-section-heading">
+    <section className="py-12 sm:py-16 lg:py-20" aria-labelledby="cta-section-heading">
       <Container>
         <div className="relative overflow-hidden rounded-3xl border border-[#1C3454] bg-gradient-to-br from-[#0B1930] via-[#08152B] to-[#040D1E] p-8 sm:p-12 lg:p-16">
           <div

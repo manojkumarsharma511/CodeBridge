@@ -6,7 +6,7 @@ import { homeFaqs } from "@/data/faqs";
 export function FAQSection() {
   return (
     <section
-      className="border-t border-[#1C3454]/80 bg-[#08152B]/45 py-16 sm:py-20 lg:py-24"
+      className="border-t border-[#1C3454]/80 bg-[#08152B]/45 py-14 sm:py-16 lg:py-20"
       aria-labelledby="faq-heading"
     >
       <Container>

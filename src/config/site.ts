@@ -33,7 +33,7 @@ export const siteConfig = {
     emailConfigured: true,
     phone: readEnv("VITE_CONTACT_PHONE", "+91 6350542691"),
     whatsappNumber: readEnv("VITE_WHATSAPP_NUMBER", "916350542691"),
-    location: readEnv("VITE_COMPANY_LOCATION", "Remote-First • Configurable Office Location"),
+    location: readEnv("VITE_COMPANY_LOCATION", "Remote-First • Global Delivery"),
     responseExpectation: "Typically responds within 1–2 business days.",
     availabilityNote:
       "Available for startup MVPs, custom software, and long-term engineering partnerships.",

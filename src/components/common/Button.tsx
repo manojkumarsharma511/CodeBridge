@@ -10,9 +10,9 @@ const baseClasses =
 
 const variantClasses: Record<Variant, string> = {
   primary:
-    "bg-[#086BFF] text-white shadow-[0_8px_24px_-8px_rgba(8,107,255,0.65)] hover:bg-[#1977FF] hover:-translate-y-0.5 active:translate-y-0 border border-[#3285FF]/40",
+    "bg-[#086BFF] text-white shadow-[0_4px_14px_-4px_rgba(8,107,255,0.42)] hover:bg-[#1977FF] hover:-translate-y-0.5 active:translate-y-0 border border-[#3B8BFF]/50",
   secondary:
-    "border border-[#1C3454] bg-[#0B1930]/85 text-white hover:border-[#00DDF5]/60 hover:bg-[#0F213D] hover:-translate-y-0.5 active:translate-y-0",
+    "border border-[#1C3454] bg-[#0B1930]/90 text-white hover:border-[#00DDF5]/65 hover:bg-[#0F213D] hover:-translate-y-0.5 active:translate-y-0",
   ghost: "text-[#AAB7CC] hover:text-white hover:bg-white/5 border border-transparent",
 };
 

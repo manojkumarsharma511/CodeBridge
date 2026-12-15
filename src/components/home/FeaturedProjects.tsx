@@ -11,7 +11,7 @@ export function FeaturedProjects() {
   const featured = projects.filter((project) => project.featured);
 
   return (
-    <section className="py-16 sm:py-20 lg:py-24" aria-labelledby="featured-projects-heading">
+    <section className="py-14 sm:py-16 lg:py-20" aria-labelledby="featured-projects-heading">
       <Container>
         <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading
@@ -25,7 +25,7 @@ export function FeaturedProjects() {
           </Button>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
+        <div className="mt-10 grid gap-6 md:grid-cols-2">
           {featured.map((project, index) => (
             <Reveal key={project.slug} delay={index * 0.06}>
               <article className="group cb-card-surface flex h-full flex-col overflow-hidden rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:border-[#086BFF]/60">

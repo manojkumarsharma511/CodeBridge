@@ -7,7 +7,7 @@ import { HeroBridgeArtwork } from "@/components/home/HeroBridgeArtwork";
 export function Hero() {
   return (
     <section
-      className="relative overflow-hidden border-b border-[#1C3454]/80 pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-20 lg:pb-24"
+      className="relative overflow-hidden border-b border-[#1C3454]/80 pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-16 lg:pb-20"
       aria-labelledby="home-hero-heading"
     >
       <div
@@ -18,9 +18,8 @@ export function Hero() {
       <Container className="relative z-10">
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
           <motion.div
-            initial={{ opacity: 0, y: 18 }}
+            initial={{ opacity: 1, y: 0 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-6"
           >
             <p className="inline-flex items-center gap-2 rounded-full border border-[#00DDF5]/30 bg-[#0B1930]/90 px-3.5 py-1.5 text-xs font-semibold tracking-[0.18em] text-[#00DDF5] uppercase">

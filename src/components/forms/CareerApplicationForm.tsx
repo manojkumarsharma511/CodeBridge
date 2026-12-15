@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
   AlertCircle,
@@ -19,7 +19,11 @@ import { submitCareerApplication, type SubmissionResult } from "@/lib/submission
 import { cn } from "@/lib/utils";
 import { careerFormSchema, type CareerFormValues, validateResumeFile } from "@/lib/validation";
 
-export function CareerApplicationForm() {
+export function CareerApplicationForm({
+  defaultPosition = jobListings[0]?.title ?? "Software Developer Intern",
+}: {
+  defaultPosition?: string;
+}) {
   const { showToast } = useToast();
   const [resumeFile, setResumeFile] = useState<File | null>(null);
   const [resumeError, setResumeError] = useState<string | null>(null);
@@ -34,6 +38,7 @@ export function CareerApplicationForm() {
     register,
     handleSubmit,
     reset,
+    setValue,
     formState: { errors, isSubmitting },
   } = useForm<CareerFormValues>({
     resolver: zodResolver(careerFormSchema),
@@ -41,12 +46,18 @@ export function CareerApplicationForm() {
       fullName: "",
       email: "",
       phone: "",
-      position: "",
+      position: defaultPosition,
       skills: "",
       message: "",
       websiteTrap: "",
     },
   });
+
+  useEffect(() => {
+    if (defaultPosition) {
+      setValue("position", defaultPosition);
+    }
+  }, [defaultPosition, setValue]);
 
   const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0] ?? null;
@@ -84,7 +95,15 @@ export function CareerApplicationForm() {
         description: result.message,
         variant: result.mode === "demo" ? "info" : "success",
       });
-      reset();
+      reset({
+        fullName: "",
+        email: "",
+        phone: "",
+        position: defaultPosition,
+        skills: "",
+        message: "",
+        websiteTrap: "",
+      });
       setResumeFile(null);
       setResumeError(null);
       setFileInputKey((prev) => prev + 1);
